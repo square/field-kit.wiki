@@ -89,3 +89,6 @@ This Field automatically uses the Adaptive Card Formatter, exposes a [Luhn Check
 </script>
 ```
 
+## Expiry Date Field
+
+This Field automatically uses the Expiry Date Formatter. The field doesn't do much on top of adding the formatter. It only runs the current value through the formatter on [`textFieldDidEndEditing`](FieldKit-Fields#textFieldDidEndEditing)
