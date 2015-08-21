@@ -2,7 +2,7 @@
 
 ## Guides
 
-* Installing & Using
+* [Installing & Using](https://github.com/square/fieldkit/wiki/Installing-&-Using)
 * Fields
 * Formatters
 * Developing
