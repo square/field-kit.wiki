@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Installing & Using**
+
 ## Installing
 
 You can [download the latest version](https://github.com/square/fieldkit/releases) and include the js file.
