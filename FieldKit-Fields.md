@@ -1,6 +1,5 @@
 > [Wiki](Home) ▸ **Fields**
 
-
 **FieldKit** builds all its more complex fields with `FieldKit.TextField` as the base class. Using TextField is very easy.
 
 ```html
