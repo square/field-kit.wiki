@@ -6,22 +6,19 @@
 Formatters should implement the following methods:
 
 ### <a name="format" href="Formatters#format">#</a> format
-> @param {string} text - raw unformatted text
->
+> @param {string} text - raw unformatted text  
 > @returns {string} - formatted text
 >
 > This method is called when a Field sets value.
 
 ### <a name="parse" href="Formatters#parse">#</a> parse
-> @param {string} text - formatted text
->
+> @param {string} text - formatted text  
 > @returns {string} - parsed text
 >
 > This is the text that is returned when you ask a field for the value. e.g. `field.value()`.
 
 ### <a name="isChangeValid" href="Formatters#isChangeValid">#</a> isChangeValid
-> @param {TextFieldStateChange} change
->
+> @param {TextFieldStateChange} change  
 > @returns {boolean}
 >
 > Determines whether the given change (`TextFieldStateChange`) should be allowed and, if so, whether it should be altered.
@@ -34,15 +31,13 @@ A generic delimited formatter. This is used as a base class for `DefaultCardForm
 #### Methods
 
 ##### <a name="delimiterAt" href="Formatters#delimiterAt">#</a> delimiterAt([_index_])
-> @param {number} index
->
+> @param {number} index  
 > @returns {?string}
 >
 > Determines the delimiter character at the given index.
 
 ##### <a name="isDelimiter" href="Formatters#isDelimiter">#</a> isDelimiter()
-> @param {string} chr
->
+> @param {string} chr  
 > @returns {boolean}
 >
 > Determines whether the given character is a delimiter.
