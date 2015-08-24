@@ -25,18 +25,8 @@ Formatters should implement the following methods:
 
 ## Provided Formatters
  * [Delimited Text Formatter](Delimited-Text-Formatter)
+ * [Credit Card Formatters](Credit-Card-Formatters)
 
-### Credit Card Formatters
-We have three types of credit card formatters that all subclass <a name="DelimitedTextFormatter" href="Delimited-Text-Formatter">DelimitedTextFormatter</a>. `DefaultCardFormatter`, `AmexCardFormatter`, and `AdaptiveCardFormatter`. None of these subclasses expose any extra methods or properties on top of those that `DelimitedTextFormatter` exposes.
-
-#### <a name="AmexCardFormatter" href="Formatters#AmexCardFormatter">#</a> AmexCardFormatter
-Amex Card Formatter is a credit card formatter that is specific to the American Express format. For example American Express card numbers are 15 characters long and generally separated into three groups, `3725 123456 78910`.
-
-#### <a name="DefaultCardFormatter" href="Formatters#DefaultCardFormatter">#</a> DefaultCardFormatter
-Default Card Formatter is a credit card formatter that is in a general format. Default card numbers are 16 characters long and generally separated into four groups, `4111 1111 1111 1111`.
-
-#### <a name="AdaptiveCardFormatter" href="Formatters#AdaptiveCardFormatter">#</a> AdaptiveCardFormatter
-Adaptive Card Formatter is a cool formatter that tries to make an intelligent decision on which formatter to use. The formatter will examine the PAN and decide if it is an Amex card number.
 
 ### Expiry Date Formatter
 Expiry Date Formatter is a subclass of <a name="DelimitedTextFormatter" href="Delimited-Text-Formatter">DelimitedTextFormatter</a>. This formatter has a few helpers built into it. If you type a number greater than 1 as the first digit of the month it will insert a zero before the digit `4| -> 04|`. It will not allow the month `00` or months greater than 12. Parse will return an Object and do the hard work of turning a two digit year into a fully qualified year.
