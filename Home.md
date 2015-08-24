@@ -2,10 +2,10 @@
 
 ## Guides
 
-* [Installing & Using](https://github.com/square/fieldkit/wiki/Installing-&-Using)
-* [Fields](https://github.com/square/fieldkit/wiki/FieldKit-Fields)
-* [Formatters](https://github.com/square/fieldkit/wiki/Formatters)
-* Developing
+* [Installing & Using](Installing-&-Using)
+* [Fields](FieldKit-Fields)
+* [Formatters](Formatters)
+* [Developing](Developing)
 * Contributing
 
 ## Issues
