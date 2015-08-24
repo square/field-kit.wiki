@@ -28,7 +28,7 @@ Formatters should implement the following methods:
  * [Credit Card Formatters](Credit-Card-Formatters)
  * [Expiry Date Formatter](Expiry-Date-Formatter)
  * [Number Formatter](Number-Formatter)
-
+ * [Phone Formatter](Phone-Formatter)
 
 
 
