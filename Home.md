@@ -6,7 +6,7 @@
 * [Fields](FieldKit-Fields)
 * [Formatters](Formatters)
 * [Developing](Developing)
-* Contributing
+* [Contributing](Contributing)
 
 ## Issues
 
