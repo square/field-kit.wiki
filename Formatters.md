@@ -57,3 +57,56 @@ Adaptive Card Formatter is a cool formatter that tries to make an intelligent de
 ### Expiry Date Formatter
 Expiry Date Formatter is a subclass of <a name="DelimitedTextFormatter" href="Formatters#delimited-text-formatter">DelimitedTextFormatter</a>. This formatter has a few helpers built into it. If you type a number greater than 1 as the first digit of the month it will insert a zero before the digit `4| -> 04|`. It will not allow the month `00` or months greater than 12. Parse will return an Object and do the hard work of turning a two digit year into a fully qualified year.
 
+### Number Formatter
+Formats and parses numbers. There are many configuration options for how to format numbers as strings, but for many users simply adjusting the {@link NumberFormatter#numberStyle}, {@link NumberFormatter#locale}, {@link NumberFormatter#currencyCode}, and {@link NumberFormatter#countryCode} values will be sufficient. NumberFormatter natively understands how to format numbers, currencies, and percentages for a variety of locales.
+
+#### Example Usage
+```js
+// Configure a NumberFormatter to display currencies.
+var f = new FieldKit.NumberFormatter();
+f.setNumberStyle(FieldKit.NumberFormatter.Style.CURRENCY);
+
+// Configure the current locale info.
+f.setLocale('en-US');
+f.setCountryCode('US');
+f.setCurrencyCode('USD');
+
+// Showing USD in US uses abbreviated currency.
+f.format(6.17);  // '$6.17'
+
+// Showing CAD in US uses fully-qualified currency.
+f.setCurrencyCode('CAD');
+f.format(6.17);  // 'CA$6.17'
+
+// Showing CAD in CA again uses abbreviated currency.
+f.setLocale('en-CA');
+f.setCountryCode('CA');
+f.format(6.17);  // '$6.17'
+
+// Showing CAD in CA to a French speaker uses correct formatting.
+f.setLocale('fr-CA');
+f.format(6.17);  // '6,17 $'
+
+// You may customize the behavior of NumberFormatter to achieve whatever
+// number formatting you need using the setter methods for the various
+// settings, or you can use the {@link NumberFormatter#positiveFormat} and
+// {@link NumberFormatter#negativeFormat} shorthand templates.
+
+var f = new FieldKit.NumberFormatter();
+
+// Using this template string…
+f.setPositiveFormat('¤#0.00');
+
+// …is equivalent to this:
+f.setPositivePrefix('¤');
+f.setPositiveSuffix('');
+f.setMinimumIntegerDigits(1);
+f.setMinimumFractionDigits(2);
+f.setMaximumFractionDigits(2);
+
+// And you can determine what the template string is for however you've
+// configured the NumberFormatter:
+f.setUsesGroupingSeparator(true);
+f.setGroupingSize(2);
+f.positiveFormat(); // '¤#,#0.00'
+```
