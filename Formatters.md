@@ -110,3 +110,230 @@ f.setUsesGroupingSeparator(true);
 f.setGroupingSize(2);
 f.positiveFormat(); // '¤#,#0.00'
 ```
+
+#### Methods
+
+##### <a name="allowsFloats" href="Formatters#allowsFloats">#</a> allowsFloats()
+> @returns {boolean}
+>
+> Gets whether this formatter will parse float number values. This value does not apply to formatting. To prevent formatting floats, set maximumFractionDigits to 0.
+
+##### <a name="setAllowsFloats" href="Formatters#setAllowsFloats">#</a> setAllowsFloats([_allowsFloats_])
+> @param {boolean} allowsFloats  
+> @returns {NumberFormatter}  
+>
+> Sets whether this formatter will parse float number values.
+
+##### <a name="alwaysShowsDecimalSeparator" href="Formatters#alwaysShowsDecimalSeparator">#</a> alwaysShowsDecimalSeparator()
+> @returns {boolean}
+>
+> Gets whether this formatter should show the decimal separator.
+
+##### <a name="setAlwaysShowsDecimalSeparator" href="Formatters#setAlwaysShowsDecimalSeparator">#</a> setAlwaysShowsDecimalSeparator([_bool_])
+> @param {boolean} alwaysShowsDecimalSeparator  
+> @returns {NumberFormatter} 
+>
+> Sets whether this formatter will show the decimal separator.
+
+##### <a name="countryCode" href="Formatters#countryCode">#</a> countryCode()
+> @returns {string}
+>
+> Gets the country code for formatter.
+
+##### <a name="setCountryCode" href="Formatters#setCountryCode">#</a> setCountryCode([_countryCode_])
+> @param {string} countryCode  
+> @returns {NumberFormatter}
+>
+> Sets the country code for formatter.
+
+##### <a name="currencyCode" href="Formatters#currencyCode">#</a> currencyCode()
+> @returns {string}
+>
+> Gets the currency code for formatter.
+
+##### <a name="setCurrencyCode" href="Formatters#setCurrencyCode">#</a> setCurrencyCode([_currencyCode_])
+> @param {string} currencyCode  
+> @returns {NumberFormatter}
+>
+> Sets the currency code for formatter.
+
+##### <a name="currencySymbol" href="Formatters#currencySymbol">#</a> currencySymbol()
+> @returns {string}
+>
+> Gets the currency symbol for formatter.
+
+##### <a name="setCurrencySymbol" href="Formatters#setCurrencySymbol">#</a> setCurrencySymbol([currencySymbol])
+> @param {string} currencySymbol  
+> @returns {NumberFormatter}
+>
+> Sets the currency symbol for formatter.
+
+
+
+
+
+
+##### <a name="decimalSeparator" href="Formatters#decimalSeparator">#</a> decimalSeparator()
+> @returns {string}
+>
+> Gets the decimal separator for formatter.
+
+##### <a name="setDecimalSeparator" href="Formatters#setDecimalSeparator">#</a> setDecimalSeparator([_decimalSeparator_])
+> @param {string} decimalSeparator  
+> @returns {NumberFormatter}
+>
+> Sets the decimal separator for formatter.
+
+##### <a name="exponent" href="Formatters#exponent">#</a> exponent()
+> @returns {string}
+>
+> Gets the number of decimal places to shift numbers before formatting.
+
+##### <a name="setExponent" href="Formatters#setExponent">#</a> setExponent([_exponent_])
+> @param exponent  
+> @returns {NumberFormatter}
+>
+> Sets the number of decimal places to shift numbers before formatting.
+
+##### <a name="groupingSeparator" href="Formatters#groupingSeparator">#</a> groupingSeparator()
+> @returns {string}
+>
+> Gets the grouping separator for formatter.
+
+##### <a name="setGroupingSeparator" href="Formatters#setGroupingSeparator">#</a> setGroupingSeparator([_groupingSeparator_])
+> @param {string} groupingSeparator  
+> @returns {NumberFormatter}
+>
+> Sets the grouping separator for formatter.
+
+##### <a name="groupingSize" href="Formatters#groupingSize">#</a> groupingSize()
+> @returns {number}
+>
+> Gets the grouping size for formatter.
+ 
+##### <a name="setGroupingSize" href="Formatters#setGroupingSize">#</a> setGroupingSize([_groupingSize_])
+> @param {number} groupingSize  
+> @returns {NumberFormatter}
+>
+> Sets the grouping size for formatter.
+ 
+##### <a name="internationalCurrencySymbol" href="Formatters#internationalCurrencySymbol">#</a> internationalCurrencySymbol()
+> @returns {string}
+>
+> Gets the international Currency Symbol for formatter.
+
+##### <a name="setInternationalCurrencySymbol" href="Formatters#setInternationalCurrencySymbol">#</a> setInternationalCurrencySymbol([_internationalCurrencySymbol_])
+> @param {string} internationalCurrencySymbol  
+> @returns {NumberFormatter}
+>
+> Sets the international Currency Symbol for formatter.
+
+##### <a name="isLenient" href="Formatters#isLenient">#</a> isLenient()
+> @returns {boolean}
+>
+> Gets if the formatter is lenient.
+
+##### <a name="setLenient" href="Formatters#setLenient">#</a> setLenient([_lenient_])
+> @param {boolean} lenient  
+> @returns {NumberFormatter}
+>
+> Sets if the formatter is lenient.
+
+##### <a name="locale" href="Formatters#locale">#</a> locale()
+> @returns {string}
+>
+> Gets the locale identifier for which this formatter is currently configured to format strings. This setting controls default settings such as the grouping separator character, decimal separator character, placement of currency and percent symbols, etc.
+
+##### <a name="setLocale" href="Formatters#setLocale">#</a> setLocale([_locale_])
+> @param {string} locale  
+> @returns {NumberFormatter}
+>
+> Sets the locale identifier for which this formatter is currently configured to format strings. This setting controls default settings such as the grouping separator character, decimal separator character, placement of currency and percent symbols, etc.
+ 
+##### <a name="maximum" href="Formatters#maximum">#</a> maximum()
+> @returns {number}
+>
+> Gets the maximum of the formatter.
+
+##### <a name="setMaximum" href="Formatters#setMaximum">#</a> setMaximum([_max_])
+> @param {number} max  
+> @returns {NumberFormatter}
+>
+> Sets the maximum of the formatter.
+  
+##### <a name="minimum" href="Formatters#minimum">#</a> minimum()
+> @returns {number}
+>
+> Gets the minimum of the formatter.
+
+##### <a name="setMinimum" href="Formatters#setMinimum">#</a> setMinimum([min])
+> @param {number} min  
+> @returns {NumberFormatter}
+>
+> Sets the minimum of the formatter.
+
+##### <a name="maximumFractionDigits" href="Formatters#maximumFractionDigits">#</a> maximumFractionDigits()
+> @returns {number}
+>
+> Gets the maximum Fraction Digits of the formatter.
+
+##### <a name="setMaximumFractionDigits" href="Formatters#setMaximumFractionDigits">#</a> setMaximumFractionDigits([maximumFractionDigits])
+> @param {number} maximumFractionDigits  
+> @returns {NumberFormatter}
+>
+> Sets the maximum Fraction Digits of the formatter.
+
+##### <a name="minimumFractionDigits" href="Formatters#minimumFractionDigits">#</a> minimumFractionDigits()
+> @returns {number}
+>
+> Gets the minimum Fraction Digits of the formatter.
+
+##### <a name="setMinimumFractionDigits" href="Formatters#setMinimumFractionDigits">#</a> setMinimumFractionDigits([minimumFractionDigits])
+> @param {number} minimumFractionDigits  
+> @returns {NumberFormatter}
+>
+> Sets the minimum Fraction Digits of the formatter.
+ 
+##### <a name="maximumIntegerDigits" href="Formatters#maximumIntegerDigits">#</a> maximumIntegerDigits()
+> @returns {number}
+>
+> Gets the maximum Integer Digits of the formatter.
+
+##### <a name="setMaximumIntegerDigits" href="Formatters#setMaximumIntegerDigits">#</a> setMaximumIntegerDigits([maximumIntegerDigits])
+> @param {number} maximumIntegerDigits  
+> @returns {NumberFormatter}
+>
+> Sets the maximum Integer Digits of the formatter.
+ 
+##### <a name="minimumIntegerDigits" href="Formatters#minimumIntegerDigits">#</a> minimumIntegerDigits()
+> @returns {number}
+>
+> Gets the minimum Integer Digits of the formatter.
+
+##### <a name="minimumIntegerDigits" href="Formatters#minimumIntegerDigits">#</a> minimumIntegerDigits([minimumIntegerDigits])
+> @param {number} minimumIntegerDigits  
+> @returns {NumberFormatter}
+>
+> Sets the minimum Integer Digits of the formatter.
+ 
+##### <a name="minusSign" href="Formatters#minusSign">#</a> minusSign()
+> @returns {?string}
+>
+> Gets the minus sign used for negative numbers in some locales.
+
+##### <a name="setMinusSign" href="Formatters#setMinusSign">#</a> setMinusSign([minusSign])
+> @param {?string} minusSign  
+> @returns {NumberFormatter}
+>
+> Sets the minus sign used for negative numbers in some locales.
+  
+##### <a name="negativeFormat" href="Formatters#negativeFormat">#</a> negativeFormat()
+> @returns {string}
+>
+> Gets the negative number format string for the current settings. For example, changing `minimumFractionDigits` from 0 to 3 would change this value from "-#" to "-#.000".
+
+##### <a name="setNegativeFormat" href="Formatters#setNegativeFormat">#</a> setNegativeFormat([negativeFormat])
+> @param {string} negativeFormat  
+> @returns null
+>
+> Configures this number formatter according to the given format string. For most usages you should simply use {@link NumberFormatter#setPositiveFormat} and configure the negative prefix and suffix separately.
