@@ -33,6 +33,7 @@ to choose which style to use.
 same API methods and relationships with other objects, so any guides and
 documentation for use Cocoa formatting may be useful in understanding how
 FieldKit works.
+
 ## Implementing a Formatter
 Formatters should implement the following methods:
 
