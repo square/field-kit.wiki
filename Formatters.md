@@ -29,6 +29,4 @@ Formatters should implement the following methods:
  * [Expiry Date Formatter](Expiry-Date-Formatter)
  * [Number Formatter](Number-Formatter)
  * [Phone Formatter](Phone-Formatter)
-
-
-
+ * [Social Security Number Formatter](Social-Security-Number-Formatter)
