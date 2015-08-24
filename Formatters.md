@@ -24,26 +24,10 @@ Formatters should implement the following methods:
 > Determines whether the given change (`TextFieldStateChange`) should be allowed and, if so, whether it should be altered.
 
 ## Provided Formatters
-
-### Delimited Text Formatter
-A generic delimited formatter. This is used as a base class for `DefaultCardFormatter`, `AmexCardFormatter`, `AdaptiveCardFormatter`, `ExpiryDateFormatter`, `PhoneFormatter`, and `SocialSecurityNumberFormatter`.
-
-#### Methods
-
-##### <a name="delimiterAt" href="Formatters#delimiterAt">#</a> delimiterAt([_index_])
-> @param {number} index  
-> @returns {?string}
->
-> Determines the delimiter character at the given index.
-
-##### <a name="isDelimiter" href="Formatters#isDelimiter">#</a> isDelimiter()
-> @param {string} chr  
-> @returns {boolean}
->
-> Determines whether the given character is a delimiter.
+ * [Delimited Text Formatter](Delimited-Text-Formatter)
 
 ### Credit Card Formatters
-We have three types of credit card formatters that all subclass <a name="DelimitedTextFormatter" href="Formatters#delimited-text-formatter">DelimitedTextFormatter</a>. `DefaultCardFormatter`, `AmexCardFormatter`, and `AdaptiveCardFormatter`. None of these subclasses expose any extra methods or properties on top of those that `DelimitedTextFormatter` exposes.
+We have three types of credit card formatters that all subclass <a name="DelimitedTextFormatter" href="Delimited-Text-Formatter">DelimitedTextFormatter</a>. `DefaultCardFormatter`, `AmexCardFormatter`, and `AdaptiveCardFormatter`. None of these subclasses expose any extra methods or properties on top of those that `DelimitedTextFormatter` exposes.
 
 #### <a name="AmexCardFormatter" href="Formatters#AmexCardFormatter">#</a> AmexCardFormatter
 Amex Card Formatter is a credit card formatter that is specific to the American Express format. For example American Express card numbers are 15 characters long and generally separated into three groups, `3725 123456 78910`.
@@ -55,7 +39,7 @@ Default Card Formatter is a credit card formatter that is in a general format. D
 Adaptive Card Formatter is a cool formatter that tries to make an intelligent decision on which formatter to use. The formatter will examine the PAN and decide if it is an Amex card number.
 
 ### Expiry Date Formatter
-Expiry Date Formatter is a subclass of <a name="DelimitedTextFormatter" href="Formatters#delimited-text-formatter">DelimitedTextFormatter</a>. This formatter has a few helpers built into it. If you type a number greater than 1 as the first digit of the month it will insert a zero before the digit `4| -> 04|`. It will not allow the month `00` or months greater than 12. Parse will return an Object and do the hard work of turning a two digit year into a fully qualified year.
+Expiry Date Formatter is a subclass of <a name="DelimitedTextFormatter" href="Delimited-Text-Formatter">DelimitedTextFormatter</a>. This formatter has a few helpers built into it. If you type a number greater than 1 as the first digit of the month it will insert a zero before the digit `4| -> 04|`. It will not allow the month `00` or months greater than 12. Parse will return an Object and do the hard work of turning a two digit year into a fully qualified year.
 
 ### Number Formatter
 Formats and parses numbers. There are many configuration options for how to format numbers as strings, but for many users simply adjusting the {@link NumberFormatter#numberStyle}, {@link NumberFormatter#locale}, {@link NumberFormatter#currencyCode}, and {@link NumberFormatter#countryCode} values will be sufficient. NumberFormatter natively understands how to format numbers, currencies, and percentages for a variety of locales.
