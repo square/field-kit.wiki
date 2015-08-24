@@ -337,3 +337,121 @@ f.positiveFormat(); // '¤#,#0.00'
 > @returns null
 >
 > Configures this number formatter according to the given format string. For most usages you should simply use {@link NumberFormatter#setPositiveFormat} and configure the negative prefix and suffix separately.
+
+##### <a name="negativeInfinitySymbol" href="Formatters#negativeInfinitySymbol">#</a> negativeInfinitySymbol()
+> @returns {string}
+
+##### <a name="setNegativeInfinitySymbol" href="Formatters#setNegativeInfinitySymbol">#</a> setNegativeInfinitySymbol(negativeInfinitySymbol)
+> @param {string} negativeInfinitySymbol  
+> @returns {NumberFormatter}
+
+##### <a name="negativePrefix" href="Formatters#negativePrefix">#</a> negativePrefix()
+> @returns {string}
+
+##### <a name="setNegativePrefix" href="Formatters#setNegativePrefix">#</a> setNegativePrefix(prefix)
+> @param {string} prefix  
+> @returns {NumberFormatter}
+
+##### <a name="negativeSuffix" href="Formatters#negativeSuffix">#</a> negativeSuffix()
+> @returns {string}
+
+##### <a name="setNegativeSuffix" href="Formatters#setNegativeSuffix">#</a> setNegativeSuffix(prefix)
+> @param {string} prefix  
+> @returns {NumberFormatter}
+
+##### <a name="notANumberSymbol" href="Formatters#notANumberSymbol">#</a> notANumberSymbol()
+> @returns {string}
+
+##### <a name="setNotANumberSymbol" href="Formatters#setNotANumberSymbol">#</a> setNotANumberSymbol(notANumberSymbol)
+> @param {string} notANumberSymbol  
+> @returns {NumberFormatter}
+
+##### <a name="nullSymbol" href="Formatters#nullSymbol">#</a> nullSymbol()
+> @returns {string}
+
+##### <a name="setNullSymbol" href="Formatters#setNullSymbol">#</a> setNullSymbol(nullSymbol)
+> @param {string} nullSymbol  
+> @returns {NumberFormatter}
+
+##### <a name="numberStyle" href="Formatters#numberStyle">#</a> numberStyle()
+> @returns {NumberFormatter.Style}
+>
+> Gets the number style used to configure various default setting values.
+
+##### <a name="setNumberStyle" href="Formatters#setNumberStyle">#</a> setNumberStyle(numberStyle)
+> @param {string} numberStyle  
+> @returns {NumberFormatter}
+>
+> Sets the number style used to configure various default setting values.
+
+##### <a name="percentSymbol" href="Formatters#percentSymbol">#</a> percentSymbol()
+> @returns {string}
+
+##### <a name="setPercentSymbol" href="Formatters#setPercentSymbol">#</a> setPercentSymbol(percentSymbol)
+> @param {string} percentSymbol  
+> @returns {NumberFormatter}
+
+##### <a name="plusSign" href="Formatters#plusSign">#</a> plusSign()
+> @returns {string}
+>
+> Gets the plus sign used in positive numbers in some locales.
+
+##### <a name="setPlusSign" href="Formatters#setPlusSign">#</a> setPlusSign(plusSign)
+> @param {?string} plusSign  
+> @returns {NumberFormatter}
+>
+> Sets the plus sign used in positive numbers in some locales.
+
+##### <a name="positiveFormat" href="Formatters#positiveFormat">#</a> positiveFormat()
+> @return {string}
+>
+> Gets the positive number format string for the current settings. For
+> example, changing `minimumFractionDigits` from 0 to 3 would change this
+> value from "#" to "#.000".
+
+##### <a name="setPositiveFormat" href="Formatters#setPositiveFormat">#</a> setPositiveFormat('00.000')
+> @param positiveFormat
+>
+> Configures this number formatter according to the given format string.
+
+##### <a name="positiveInfinitySymbol" href="Formatters#positiveInfinitySymbol">#</a> positiveInfinitySymbol()
+> @returns {string}
+
+##### <a name="setPositiveInfinitySymbol" href="Formatters#setPositiveInfinitySymbol">#</a> setPositiveInfinitySymbol(positiveInfinitySymbol)
+> @param {string} positiveInfinitySymbol  
+> @returns {NumberFormatter}
+
+##### <a name="positivePrefix" href="Formatters#positivePrefix">#</a> positivePrefix()
+> @returns {string}
+
+##### <a name="setPositivePrefix" href="Formatters#setPositivePrefix">#</a> setPositivePrefix(prefix)
+> @param {string} prefix  
+> @returns {NumberFormatter}
+
+##### <a name="positiveSuffix" href="Formatters#positiveSuffix">#</a> positiveSuffix()
+> @returns {string}
+
+##### <a name="setPositiveSuffix" href="Formatters#setPositiveSuffix">#</a> setPositiveSuffix(prefix)
+> @param {string} prefix  
+> @returns {NumberFormatter}
+
+##### <a name="roundingMode" href="Formatters#roundingMode">#</a> roundingMode()
+> @returns {Function}
+
+##### <a name="setRoundingMode" href="Formatters#setRoundingMode">#</a> setRoundingMode(roundingMode)
+> @param {Function} roundingMode  
+> @returns {NumberFormatter}
+
+##### <a name="usesGroupingSeparator" href="Formatters#usesGroupingSeparator">#</a> usesGroupingSeparator()
+> @returns {boolean}
+
+##### <a name="setUsesGroupingSeparator" href="Formatters#setUsesGroupingSeparator">#</a> setUsesGroupingSeparator(usesGroupingSeparator)
+> @param {boolean} usesGroupingSeparator  
+> @returns {NumberFormatter}
+
+##### <a name="zeroSymbol" href="Formatters#zeroSymbol">#</a> zeroSymbol()
+> @returns {string}
+
+##### <a name="setZeroSymbol" href="Formatters#setZeroSymbol">#</a> setZeroSymbol(zeroSymbol)
+> @param {string} zeroSymbol  
+> @returns {NumberFormatter}
