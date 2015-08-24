@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ ** Developing**
+> [Wiki](Home) ▸ **Developing**
 
 ## Setup
 Prerequisites:
