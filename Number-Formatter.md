@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [Formatters](Formatters) ▸ **Number Formatter**
 
 ## Number Formatter
-Formats and parses numbers. There are many configuration options for how to format numbers as strings, but for many users simply adjusting the {@link NumberFormatter#numberStyle}, {@link NumberFormatter#locale}, {@link NumberFormatter#currencyCode}, and {@link NumberFormatter#countryCode} values will be sufficient. NumberFormatter natively understands how to format numbers, currencies, and percentages for a variety of locales.
+Formats and parses numbers. There are many configuration options for how to format numbers as strings, but for many users simply adjusting the [numberStyle](Number-Formatter#setNumberStyle), [locale](Number-Formatter#setLocale), [currencyCode](Number-Formatter#setCurrencyCode), and [countryCode](Number-Formatter#setCountryCode) values will be sufficient. NumberFormatter natively understands how to format numbers, currencies, and percentages for a variety of locales.
 
 ### Example Usage
 ```js
