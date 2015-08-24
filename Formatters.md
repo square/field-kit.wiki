@@ -53,3 +53,7 @@ Default Card Formatter is a credit card formatter that is in a general format. D
 
 #### <a name="AdaptiveCardFormatter" href="Formatters#AdaptiveCardFormatter">#</a> AdaptiveCardFormatter
 Adaptive Card Formatter is a cool formatter that tries to make an intelligent decision on which formatter to use. The formatter will examine the PAN and decide if it is an Amex card number.
+
+### Expiry Date Formatter
+Expiry Date Formatter is a subclass of <a name="DelimitedTextFormatter" href="Formatters#delimited-text-formatter">DelimitedTextFormatter</a>. This formatter has a few helpers built into it. If you type a number greater than 1 as the first digit of the month it will insert a zero before the digit `4| -> 04|`. It will not allow the month `00` or months greater than 12. Parse will return an Object and do the hard work of turning a two digit year into a fully qualified year.
+
