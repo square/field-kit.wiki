@@ -393,3 +393,17 @@ f.positiveFormat(); // '¤#,#0.00'
 #### <a name="setZeroSymbol" href="Number-Formatter#setZeroSymbol">#</a> setZeroSymbol(zeroSymbol)
 > @param {string} zeroSymbol  
 > @returns {NumberFormatter}
+
+### Properties
+
+#### <a name="Style-NONE" href="Number-Formatter#Style-NONE">#</a> NumberFormatter.Style.NONE
+#### <a name="Style-CURRENCY" href="Number-Formatter#Style-CURRENCY">#</a> NumberFormatter.Style.CURRENCY
+#### <a name="Style-PERCENT" href="Number-Formatter#Style-PERCENT">#</a> NumberFormatter.Style.PERCENT
+
+#### <a name="Rounding-CEILING" href="Number-Formatter#Rounding-CEILING">#</a> NumberFormatter.Rounding.CEILING
+#### <a name="Rounding-DOWN" href="Number-Formatter#Rounding-DOWN">#</a> NumberFormatter.Rounding.DOWN
+#### <a name="Rounding-FLOOR" href="Number-Formatter#Rounding-FLOOR">#</a> NumberFormatter.Rounding.FLOOR
+#### <a name="Rounding-HALF_DOWN" href="Number-Formatter#Rounding-HALF_DOWN">#</a> NumberFormatter.Rounding.HALF_DOWN
+#### <a name="Rounding-HALF_EVEN" href="Number-Formatter#Rounding-HALF_EVEN">#</a> NumberFormatter.Rounding.HALF_EVEN
+#### <a name="Rounding-HALF_UP" href="Number-Formatter#Rounding-HALF_UP">#</a> NumberFormatter.Rounding.HALF_UP
+#### <a name="Rounding-UP" href="Number-Formatter#Rounding-UP">#</a> NumberFormatter.Rounding.UP
