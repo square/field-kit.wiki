@@ -27,6 +27,10 @@ This will start Karma and a browser. It will rerun the tests anytime the files c
 
 _Note this will only run Unit Tests_
 
+### Testing Notes
+
+- The Unit Tests will run with a default UA of Chrome unless you use a helper that states otherwise.
+
 ## Testing with FieldKit
 
 In your application's acceptance tests you'll want to ensure that your FieldKit
