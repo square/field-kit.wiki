@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Fields**
 
-**FieldKit** builds all its more complex fields with `FieldKit.TextField` as the base class. Using TextField is very easy.
+**Field-Kit** builds all its more complex fields with `FieldKit.TextField` as the base class. Using TextField is very easy.
 
 ```html
 <input type="text" id="text-field-example" />
@@ -14,10 +14,10 @@
 
 Fields that add additional functionality to a specific use case.
 
-All FieldKit Fields enable you to listen on some basic events over the lifetime of an input.
+All Field-Kit Fields enable you to listen on some basic events over the lifetime of an input.
 
 ### Note
-FieldKit will disable `autocapitalization` unless you specifically turn it on
+Field-Kit will disable `autocapitalization` unless you specifically turn it on
 with an attribute on the `input`. We recommend that you use a formatter to handle
 capitalizations for your fields instead of using `autocapitalization`.
 
