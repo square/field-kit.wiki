@@ -31,9 +31,9 @@ _Note this will only run Unit Tests_
 
 - The Unit Tests will run with a default UA of Chrome unless you use a helper that states otherwise.
 
-## Testing with FieldKit
+## Testing with Field-Kit
 
-In your application's acceptance tests you'll want to ensure that your FieldKit
+In your application's acceptance tests you'll want to ensure that your Field-Kit
 fields interact with your application properly. To do this you'll need to
 simulate user interaction more precisely than you may be used to in the past.
 For example, you can't simply use jQuery to set the value of an input and
