@@ -3,7 +3,7 @@
 ## Guides
 
 * [Installing & Using](Installing-&-Using)
-* [Fields](FieldKit-Fields)
+* [Fields](Field-Kit-Fields)
 * [Formatters](Formatters)
 * [Developing](Developing)
 * [Contributing](Contributing)
