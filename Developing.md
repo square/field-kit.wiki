@@ -1,10 +1,6 @@
 > [Wiki](Home) ▸ **Developing**
 
 ## Setup
-Prerequisites:
-
-* closure-compiler (`$ brew install closure-compiler`)
-
 First, install the development dependencies:
 
 ```shell
@@ -24,11 +20,12 @@ compiled and ready to test interactively in the browser. You can do that using
 `script/develop`:
 
 ```shell
-$ ./script/develop
+$ $(npm bin)/karma start
 ```
 
-That will run the tests in PhantomJS whenever files are changed. You can run
-the tests in other browsers by opening http://localhost:9876/.
+This will start Karma and a browser. It will rerun the tests anytime the files change.
+
+_Note this will only run Unit Tests_
 
 ## Testing with FieldKit
 
