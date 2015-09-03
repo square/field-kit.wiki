@@ -2,7 +2,7 @@
 
 ## Installing
 
-You can [download the latest version](https://github.com/square/fieldkit/releases) and include the js file.
+You can [download the latest version](https://github.com/square/field-kit/releases) and include the js file.
 
 ```html
 <html>
@@ -20,13 +20,13 @@ You can [download the latest version](https://github.com/square/fieldkit/release
 </html>
 ```
 
-You can use also [npm](https://www.npmjs.com/) to install FieldKit for use in your project.
+You can use also [npm](https://www.npmjs.com/) to install Field-Kit for use in your project.
 
-`$ npm i fieldkit --save`
+`$ npm i field-kit --save`
 
 ## Usage
 
-Once you have the `FieldKit` instance available on your page, the simplest usage is:
+Once you have the `Field-Kit` instance available on your page, the simplest usage is:
 
 ```html
 <input type="text" id="text-field-example" />
