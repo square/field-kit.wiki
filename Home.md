@@ -1,9 +1,9 @@
-**Field-Kit** is a JavaScript library for formatting HTML inputs.
+**FieldKit** is a JavaScript library for formatting HTML inputs.
 
 ## Guides
 
 * [Installing & Using](Installing-&-Using)
-* [Fields](Field-Kit-Fields)
+* [Fields](FieldKit-Fields)
 * [Formatters](Formatters)
 * [Developing](Developing)
 * [Contributing](Contributing)
