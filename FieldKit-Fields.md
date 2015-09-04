@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Fields**
 
-**Field-Kit** builds all its more complex fields with `FieldKit.TextField` as the base class. Using TextField is very easy.
+**FieldKit** builds all its more complex fields with `FieldKit.TextField` as the base class. Using TextField is very easy.
 
 ```html
 <input type="text" id="text-field-example" />
@@ -14,10 +14,10 @@
 
 Fields that add additional functionality to a specific use case.
 
-All Field-Kit Fields enable you to listen on some basic events over the lifetime of an input.
+All FieldKit Fields enable you to listen on some basic events over the lifetime of an input.
 
 ### Note
-Field-Kit will disable `autocapitalization` unless you specifically turn it on
+FieldKit will disable `autocapitalization` unless you specifically turn it on
 with an attribute on the `input`. We recommend that you use a formatter to handle
 capitalizations for your fields instead of using `autocapitalization`.
 
@@ -27,13 +27,13 @@ the user manually uncaps the text**
 ## Delegates (Events)
 
 ### Events
-#### <a name="textDidChange" href="Field-Kit-Fields#textDidChange">#</a> textDidChange
+#### <a name="textDidChange" href="FieldKit-Fields#textDidChange">#</a> textDidChange
 > Called when the user has changed the text of the field.
 
-#### <a name="textFieldDidEndEditing" href="Field-Kit-Fields#textFieldDidEndEditing">#</a> textFieldDidEndEditing
+#### <a name="textFieldDidEndEditing" href="FieldKit-Fields#textFieldDidEndEditing">#</a> textFieldDidEndEditing
 > Called when the user has in some way declared that they are done editing, such as leaving the field or perhaps pressing enter.
 
-#### <a name="textFieldDidBeginEditing" href="Field-Kit-Fields#textFieldDidBeginEditing">#</a> textFieldDidBeginEditing
+#### <a name="textFieldDidBeginEditing" href="FieldKit-Fields#textFieldDidBeginEditing">#</a> textFieldDidBeginEditing
 > Called when the user has in some way started editing
 
 
@@ -61,22 +61,22 @@ This Field automatically uses the Adaptive Card Formatter, exposes a [Luhn Check
 
 ### Methods
 
-#### <a name="setCardMaskStrategy" href="Field-Kit-Fields#setCardMaskStrategy">#</a> field.setCardMaskStrategy([_CardMaskStrategy_])
+#### <a name="setCardMaskStrategy" href="FieldKit-Fields#setCardMaskStrategy">#</a> field.setCardMaskStrategy([_CardMaskStrategy_])
 > Sets the type of masking this field uses.
 
-#### <a name="cardMaskStrategy" href="Field-Kit-Fields#cardMaskStrategy">#</a> field.cardMaskStrategy()
+#### <a name="cardMaskStrategy" href="FieldKit-Fields#cardMaskStrategy">#</a> field.cardMaskStrategy()
 > Gets the type of masking this field uses.
 
-#### <a name="cardType" href="Field-Kit-Fields#cardType">#</a> field.cardType()
+#### <a name="cardType" href="FieldKit-Fields#cardType">#</a> field.cardType()
 > Gets the card type for the current value.
 
 ### Properties
 
-#### <a name="DoneEditing" href="Field-Kit-Fields#DoneEditing">#</a> CardTextField.CardMaskStrategy.DoneEditing
+#### <a name="DoneEditing" href="FieldKit-Fields#DoneEditing">#</a> CardTextField.CardMaskStrategy.DoneEditing
 > Property can be passed into [setCardMaskStrategy](FieldKit-Fields#setCardMaskStrategy) to make the field mask on the [textFieldDidEndEditing](FieldKit-Fields#textFieldDidEndEditing) event.
 
 
-#### <a name="None" href="Field-Kit-Fields#None">#</a> CardTextField.CardMaskStrategy.None
+#### <a name="None" href="FieldKit-Fields#None">#</a> CardTextField.CardMaskStrategy.None
 > Property can be passed into [setCardMaskStrategy](FieldKit-Fields#setCardMaskStrategy) to make the field have no masking.
 
 ### Usage
@@ -99,4 +99,4 @@ This Field automatically uses the Adaptive Card Formatter, exposes a [Luhn Check
 
 ## Expiry Date Field
 
-This Field automatically uses the Expiry Date Formatter. The field doesn't do much on top of adding the formatter. It only runs the current value through the formatter on [`textFieldDidEndEditing`](Field-Kit-Fields#textFieldDidEndEditing) so that a value like `12/4` will turn to `12/04`.
+This Field automatically uses the Expiry Date Formatter. The field doesn't do much on top of adding the formatter. It only runs the current value through the formatter on [`textFieldDidEndEditing`](FieldKit-Fields#textFieldDidEndEditing) so that a value like `12/4` will turn to `12/04`.
