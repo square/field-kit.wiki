@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Formatters**
 
-**Field-Kit** [Fields](https://github.com/square/field-kit/wiki/FieldKit-Fields) call out to formatters for information on how the text should be formatted, if the text is valid, and how to parse formatted text.
+**FieldKit** [Fields](https://github.com/square/field-kit/wiki/FieldKit-Fields) call out to formatters for information on how the text should be formatted, if the text is valid, and how to parse formatted text.
 
 Formatters provide two main methods: `parse()` and `format()`. `parse()` takes
 a string and returns the value represented by that string, e.g. a `Date` object
@@ -12,7 +12,7 @@ Formatters may also assist with as-you-type editing by implementing the
 `isChangeValid()` method which can by used to prevent or alter changes to a
 text field that would make the value invalid.
 
-Field-Kit comes bundled with a few useful formatters, such as
+FieldKit comes bundled with a few useful formatters, such as
 `FieldKit.NumberFormatter`, which implements `isChangeValid()` to help users to
 only enter valid numbers:
 
