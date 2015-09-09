@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ [Formatters](Formatters) ▸ **Credit Card Formatters**
 
+![](https://cloud.githubusercontent.com/assets/967026/9753726/a9cc6346-5675-11e5-885d-4b9f2dd7d7ec.gif)
+
 ## Credit Card Formatters
 We have three types of credit card formatters that all subclass <a name="DelimitedTextFormatter" href="Delimited-Text-Formatter">DelimitedTextFormatter</a>. `DefaultCardFormatter`, `AmexCardFormatter`, and `AdaptiveCardFormatter`. None of these subclasses expose any extra methods or properties on top of those that `DelimitedTextFormatter` exposes.
 
