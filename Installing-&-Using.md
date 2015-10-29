@@ -2,7 +2,7 @@
 
 ## Installing
 
-You can [download the latest version](https://github.com/square/field-kit/releases) and include the js file.
+You can download the latest version from [GitHub](https://github.com/square/field-kit/releases) or from our [CDN](https://cdnjs.com/libraries/field-kit) and include the js file.
 
 ```html
 <html>
@@ -19,6 +19,8 @@ You can [download the latest version](https://github.com/square/field-kit/releas
   </body>
 </html>
 ```
+
+You may also link to the CDN file directly. https://cdnjs.com/libraries/field-kit
 
 You can use also [npm](https://www.npmjs.com/) to install FieldKit for use in your project.
 
