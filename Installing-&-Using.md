@@ -21,6 +21,7 @@ You can download the latest version from [GitHub](https://github.com/square/fiel
 ```
 
 You may also link to the CDN file directly. https://cdnjs.com/libraries/field-kit
+Make sure you add the `charset="utf-8"` attribute to your script tag.
 
 You can use also [npm](https://www.npmjs.com/) to install FieldKit for use in your project.
 
